@@ -1,7 +1,7 @@
 ---
 title: Create a Decision Item
 description: Learn how to create a decision item using the Offer Library API.
-feature: Decisioning, API, Collections
+feature: Decision Management, API, Collections
 topic: Integrations
 role: Data Engineer
 level: Experienced

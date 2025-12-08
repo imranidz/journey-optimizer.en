@@ -1,7 +1,7 @@
 ---
 title: Create an eligibility rule
 description: Eligibility rules allow you to define the eligible candidates based on what you want to target, such as profile attributes and audiences.
-feature: Decisioning, API, Collections
+feature: Decision Management, API, Collections
 topic: Integrations
 role: Data Engineer
 level: Experienced
@@ -24,7 +24,7 @@ POST /{ENDPOINT_PATH}/eligibility-rules
 **Request**
 
 ```shell
-curl -X POST 'https://platform.adobe.io/data/core/dps/eligibility-rules' \
+curl -X POST 'https://platform.adobe.io/data/core/dps/offer-rules' \
 -H 'Content-Type: application/json' \
 -H 'Authorization: Bearer {ACCESS_TOKEN}' \
 -H 'x-api-key: {API_KEY}' \
