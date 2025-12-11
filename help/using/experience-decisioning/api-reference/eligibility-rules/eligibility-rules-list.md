@@ -22,7 +22,7 @@ GET /{ENDPOINT_PATH}/offer-rules?{QUERY_PARAMS}
 | Parameter | Description | Example |
 | --------- | ----------- | ------- |
 | `{ENDPOINT_PATH}` | The endpoint path for persistence APIs. | `https://platform.adobe.io/data/core/dps` |
-| `{QUERY_PARAMS}` | exdRule. | `property=exdRule%3D%3Dtrue` |
+| `{QUERY_PARAMS}` | exdRule. This ensures you are looking up Experience Decisioning (EXD) rules as opposed to legacy Decision Management rules | `property=exdRule%3D%3Dtrue` |
 
 ## Using query parameters {#using-query-parameters}
 
